@@ -1,0 +1,93 @@
+﻿english,chinese,category,aliases,start_in
+Resistor,电阻,Electronic components,res,SEG Electronics Market; Huaqiang Electronic World
+Capacitor,电容,Electronic components,cap; ceramic capacitor,SEG Electronics Market; Huaqiang Electronic World
+Electrolytic capacitor,电解电容,Electronic components,electrolytic cap,SEG Electronics Market; Huaqiang Electronic World
+Inductor,电感,Electronic components,coil,SEG Electronics Market; Huaqiang Electronic World
+Diode,二极管,Electronic components,rectifier diode,SEG Electronics Market; Huaqiang Electronic World
+LED (indicator),发光二极管,Electronic components,led diode; indicator led; 5mm led,SEG Electronics Market; Huaqiang Electronic World
+Transistor,三极管,Electronic components,bjt,SEG Electronics Market; Huaqiang Electronic World
+MOSFET,MOS管,Electronic components,mos,SEG Electronics Market; Huaqiang Electronic World
+Crystal oscillator,晶振,Electronic components,crystal; oscillator,SEG Electronics Market; Huaqiang Electronic World
+Relay,继电器,Electronic components,,SEG Electronics Market; Huaqiang Electronic World
+Connector,连接器,Electronic components,plug; socket,SEG Electronics Market; Huaqiang Electronic World
+Pin header,排针,Electronic components,header pins,SEG Electronics Market; Huaqiang Electronic World
+JST connector cable,JST端子线,Electronic components,jst; jst cable,SEG Electronics Market; Huaqiang Electronic World
+USB-C connector,Type-C母座,Electronic components,usb-c port; type-c socket,SEG Electronics Market; Huaqiang Electronic World
+Switch,开关,Electronic components,toggle switch; slide switch,SEG Electronics Market; Huaqiang Electronic World
+Push button,轻触按键,Electronic components,tactile switch; button,SEG Electronics Market; Huaqiang Electronic World
+Fuse,保险丝,Electronic components,,SEG Electronics Market; Huaqiang Electronic World
+Breadboard,面包板,Electronic components,,SEG Electronics Market; Huaqiang Electronic World
+Jumper wires,杜邦线,Electronic components,dupont wire; jumper cables,SEG Electronics Market; Huaqiang Electronic World
+Bare PCB,PCB空板,Electronic components,pcb; printed circuit board,SEG Electronics Market; Huaqiang Electronic World
+Perfboard,洞洞板,Electronic components,protoboard; stripboard,SEG Electronics Market; Huaqiang Electronic World
+Heat shrink tubing,热缩管,Electronic components,heat shrink,SEG Electronics Market; Huaqiang Electronic World
+18650 lithium battery,18650锂电池,Electronic components,18650; lithium battery; li-ion battery,SEG Electronics Market; Huaqiang Electronic World
+Buzzer,蜂鸣器,Electronic components,piezo,SEG Electronics Market; Huaqiang Electronic World
+Microcontroller,单片机,Chips and part numbers,mcu,Huaqiang Electronic World; SEG Electronics Market
+Voltage regulator,稳压芯片,Chips and part numbers,ldo; regulator; ams1117,Huaqiang Electronic World; SEG Electronics Market
+IC chip,芯片,Chips and part numbers,ic; integrated circuit; chip,Huaqiang Electronic World; SEG Electronics Market
+Flash memory chip,存储芯片,Chips and part numbers,flash chip; eeprom,Huaqiang Electronic World; SEG Electronics Market
+Arduino board,Arduino开发板,Dev boards and modules,arduino; arduino uno; arduino nano,SEG Electronics Market; Huaqiang Electronic World
+ESP32 dev board,ESP32开发板,Dev boards and modules,esp32; esp32 board,SEG Electronics Market; Huaqiang Electronic World
+ESP8266 board,ESP8266开发板,Dev boards and modules,esp8266; nodemcu,SEG Electronics Market; Huaqiang Electronic World
+Raspberry Pi,树莓派,Dev boards and modules,pi; rpi,SEG Electronics Market; Huaqiang Electronic World
+STM32 board,STM32开发板,Dev boards and modules,stm32; blue pill,SEG Electronics Market; Huaqiang Electronic World
+Sensor module,传感器模块,Dev boards and modules,sensor,SEG Electronics Market; Huaqiang Electronic World
+Bluetooth module,蓝牙模块,Dev boards and modules,ble module,SEG Electronics Market; Huaqiang Electronic World
+Wi-Fi module,WiFi模块,Dev boards and modules,wifi module,SEG Electronics Market; Huaqiang Electronic World
+OLED display module,OLED显示屏,Dev boards and modules,oled; oled screen,SEG Electronics Market; Huaqiang Electronic World
+Relay module,继电器模块,Dev boards and modules,,SEG Electronics Market; Huaqiang Electronic World
+Stepper motor,步进电机,Dev boards and modules,stepper; nema 17,SEG Electronics Market; Huaqiang Electronic World
+Servo motor,舵机,Dev boards and modules,servo; sg90,SEG Electronics Market; Huaqiang Electronic World
+SSD,固态硬盘,Computers and parts,solid state drive; nvme,SEG Electronics Market; Huaqiang Electronic World
+Hard drive,机械硬盘,Computers and parts,hdd,SEG Electronics Market; Huaqiang Electronic World
+RAM,内存条,Computers and parts,memory; ddr4; ddr5,SEG Electronics Market; Huaqiang Electronic World
+Graphics card,显卡,Computers and parts,gpu; video card,SEG Electronics Market; Huaqiang Electronic World
+CPU,CPU（处理器）,Computers and parts,processor,SEG Electronics Market; Huaqiang Electronic World
+Motherboard,主板,Computers and parts,,SEG Electronics Market; Huaqiang Electronic World
+PC power supply,电脑电源,Computers and parts,psu; power supply,SEG Electronics Market; Huaqiang Electronic World
+Computer case,机箱,Computers and parts,pc case,SEG Electronics Market; Huaqiang Electronic World
+Keyboard,键盘,Computers and parts,mechanical keyboard,SEG Electronics Market; Huaqiang Electronic World
+Mouse,鼠标,Computers and parts,,SEG Electronics Market; Huaqiang Electronic World
+Monitor,显示器,Computers and parts,,SEG Electronics Market; Huaqiang Electronic World
+USB flash drive,U盘,Computers and parts,usb stick; thumb drive; flash drive,SEG Electronics Market; Huaqiang Electronic World
+microSD card,TF卡（内存卡）,Computers and parts,micro sd; sd card; tf card; memory card,SEG Electronics Market; Huaqiang Electronic World
+USB hub,USB集线器（HUB）,Computers and parts,usb splitter,SEG Electronics Market; Huaqiang Electronic World
+Laptop,笔记本电脑,Computers and parts,notebook,SEG Electronics Market; Huaqiang Electronic World
+Router,路由器,Computers and parts,wifi router; wireless router,SEG Electronics Market; Huaqiang Electronic World
+Speaker,音箱,Computers and parts,bluetooth speaker,SEG Electronics Market; Huaqiang Electronic World
+Printer,打印机,Computers and parts,,SEG Electronics Market; Huaqiang Electronic World
+Smartphone,手机,Phones and phone accessories,phone; mobile phone,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Used iPhone,二手苹果手机,Phones and phone accessories,iphone; second hand iphone; refurbished iphone,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Phone case,手机壳,Phones and phone accessories,case; cover,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Screen protector,钢化膜,Phones and phone accessories,tempered glass,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Phone charger,充电器,Phones and phone accessories,charger; wall charger,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+GaN fast charger,氮化镓快充,Phones and phone accessories,gan charger; fast charger,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+USB-C cable,Type-C数据线,Phones and phone accessories,usb-c cable; usb c cable; type-c cable; charging cable,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Lightning cable,苹果数据线,Phones and phone accessories,iphone cable,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Power bank,充电宝,Phones and phone accessories,portable charger; battery pack; powerbank,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Replacement phone screen,手机屏幕总成,Phones and phone accessories,phone screen; phone display; iphone screen; 苹果屏幕; 手机屏幕,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Replacement phone battery,手机电池,Phones and phone accessories,phone battery,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Wireless earbuds,蓝牙耳机,Phones and phone accessories,earbuds; earphones; headphones,Yuanwang Digital Mall; SEG Electronics Market; Huaqiang Electronic World
+Smartwatch,智能手表,Wearables,smart watch,SEG Electronics Market; Huaqiang Electronic World
+Fitness band,智能手环,Wearables,fitness tracker; smart band,SEG Electronics Market; Huaqiang Electronic World
+Drone,无人机,Gadgets and cameras,,Huaqiang Electronic World
+Action camera,运动相机,Gadgets and cameras,,Huaqiang Electronic World
+Projector,投影仪,Gadgets and cameras,beamer,Huaqiang Electronic World
+Game controller,游戏手柄,Gadgets and cameras,gamepad,Huaqiang Electronic World
+LED strip,LED灯带,LEDs and displays,led tape,Huaqiang Electronic World
+LED bulb,LED灯泡,LEDs and displays,,Huaqiang Electronic World
+LED display screen,LED显示屏,LEDs and displays,led sign; led matrix,Huaqiang Electronic World
+LCD panel,液晶屏,LEDs and displays,lcd; lcd screen,Huaqiang Electronic World
+Security camera,监控摄像头,Security cameras,cctv; ip camera; surveillance camera,Huaqiang Electronic World
+HDMI cable,HDMI线,"Cables, adapters and consumables",hdmi,SEG Electronics Market; Huaqiang Electronic World
+Adapter,转接头,"Cables, adapters and consumables",dongle; converter,SEG Electronics Market; Huaqiang Electronic World
+AA battery,5号电池,"Cables, adapters and consumables",aa batteries,SEG Electronics Market; Huaqiang Electronic World
+Soldering iron,电烙铁,Tools and test equipment,soldering station,Huaqiang Electronic World; SEG Electronics Market
+Solder wire,焊锡丝,Tools and test equipment,solder,Huaqiang Electronic World; SEG Electronics Market
+Soldering flux,助焊剂,Tools and test equipment,flux,Huaqiang Electronic World; SEG Electronics Market
+Multimeter,万用表,Tools and test equipment,voltmeter,Huaqiang Electronic World; SEG Electronics Market
+Oscilloscope,示波器,Tools and test equipment,scope,Huaqiang Electronic World; SEG Electronics Market
+Hot air rework station,热风枪,Tools and test equipment,hot air gun,Huaqiang Electronic World; SEG Electronics Market
+Tweezers,镊子,Tools and test equipment,,Huaqiang Electronic World; SEG Electronics Market
+Precision screwdriver set,精密螺丝刀套装,Tools and test equipment,screwdriver,Huaqiang Electronic World; SEG Electronics Market
